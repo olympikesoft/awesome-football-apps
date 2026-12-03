@@ -128,6 +128,7 @@ Explore platforms for match data, player statistics, historical results, and per
 - [FBref](https://fbref.com/) — football statistics and historical data.
 - [Transfermarkt](https://www.transfermarkt.com/) — transfer data, squads, and player market values.
 - [WorldFootball.net](https://www.worldfootball.net/) — football history, results, and tables.
+- [Tacticus](https://tacticus.net/) — free daily match notes with recent form, head-to-head, and goal timing, in English, French, Spanish, and Portuguese.
 
 ## Football News and RSS Feeds
 
