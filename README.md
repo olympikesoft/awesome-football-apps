@@ -119,6 +119,7 @@ Football rivalries and fan debates are part of the game.
 - [FootyChat Fan Battles](https://footychat.app/battles) — participate in team-versus-team fan voting.
 - [FootyChat Football Matches](https://footychat.app/matches) — find matches to follow and discuss.
 - [FootyChat Community](https://footychat.app/community) — connect with other football supporters.
+- [VS Sports Polls](https://vs-platform-staging.onrender.com/?utm_campaign=awesomefootball_en_202612) — request access to a free multilingual playtest and predict who would win a Spain–Argentina rematch.
 
 ## Football Scores and Statistics
 
