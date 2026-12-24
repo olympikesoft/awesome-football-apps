@@ -128,6 +128,7 @@ Explore platforms for match data, player statistics, historical results, and per
 - [FBref](https://fbref.com/) — football statistics and historical data.
 - [Transfermarkt](https://www.transfermarkt.com/) — transfer data, squads, and player market values.
 - [WorldFootball.net](https://www.worldfootball.net/) — football history, results, and tables.
+- [Football Outcome Explorer](https://betbase.site/en/tools/football-outcome-explorer) — compare home wins, draws and away wins by league and season across 7,230 matches in five European leagues, with CSV export.
 
 ## Football News and RSS Feeds
 
